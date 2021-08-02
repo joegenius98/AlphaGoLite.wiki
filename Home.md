@@ -1,0 +1,3 @@
+Welcome to the AlphaGoLite wiki!
+
+More to come…
